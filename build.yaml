@@ -18,12 +18,9 @@
 #     artifact-name: corne_left_with_studio
 #
 ---
-name: Build ZMK firmware
-on: [push, pull_request, workflow_dispatch]
-
-jobs:
-  build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
-    with:
-      board: nice_nano//zmk
+include:
+  - board: nice_nano//zmk
+    shield: sofle_left
+  - board: nice_nano//zmk
+    shield: sofle_right
 #commit
