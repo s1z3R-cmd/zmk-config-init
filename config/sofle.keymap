@@ -90,7 +90,7 @@
             >;
 
             sensor-bindings =
-                <&inc_dec_kp (LS(LG(RIGHT))) LS(LG(LEFT))>,
+                <&inc_dec_kp (LS(LG(LEFT_ARROW))) LS(LG(RIGHT))>,
                 <&inc_dec_kp PG_UP PG_DN>;
         };
 
